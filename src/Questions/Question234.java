@@ -37,6 +37,22 @@ class LinkedList{
 	return true;	
 	}
 	
+	
+	public void print() {
+		
+		Node temp=head;
+		
+		if(temp==null) {
+			System.out.println("List is empty !!");
+		}
+		else {
+			while(temp!=null) {
+				System.out.println(temp.data);
+				temp=temp.next;
+			}
+		}
+	}
+	
 	public Node reverse(Node head) {
 		this.head=head;
 		if(head==null || head.next==null) {
@@ -88,7 +104,9 @@ class LinkedList{
 			second=second.next;
 		}
 	return true;	
-	}	
+	}
+	
+	
 }
 
 
@@ -103,6 +121,8 @@ public class Question234 {
 		list.add(3);
 		list.add(2);
 		list.add(1);
+		
+		list.print();
 		
 		System.out.println(list.isPallindrome());
 		

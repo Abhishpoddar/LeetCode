@@ -16,7 +16,7 @@ public class Question4 {
 				nums[k++]=nums1[i++];
 			}
 			else {
-				nums[k++]=nums2[j++];
+				nums[k++]=nums2[j++];	
 			}
 		}
 		
