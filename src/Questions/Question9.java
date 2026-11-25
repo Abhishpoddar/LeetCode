@@ -4,7 +4,7 @@ public class Question9 {
 	
 	public static int reverse(int num) {
 
-		if (num == 0 || num == 1)
+		if (num == 0 ||  num == 1)
 			return num;
 
 		int rev = 0;
